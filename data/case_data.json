@@ -29557,7 +29557,8 @@
       "oyez_metadata_sha256": "1bde9fad59a18f60554c4dd287d1a351b11e86a342bd7031e7d3e5b1d8952019",
       "b2_url": "https://podcast.scotusstats.com/2026/25-183.mp3",
       "media_uploaded_revision": "f487e44baba101cb57ca0856e4a3d9e95818f51fed4d2de713de2e942b87d3fb",
-      "vtt_url": "https://podcast.scotusstats.com/2026/25-183.vtt"
+      "vtt_url": "https://podcast.scotusstats.com/2026/25-183.vtt",
+      "artwork_url": "https://scotusstats.com/podcast/alignment/2026-11-30-25-183-argument-1-cb95666c32e0547c82e592ba22d5d5f4513c6e30e4b782ec23e58577cbc1e848.jpg"
     },
     "25-842": {
       "docket_number": "25-842",
