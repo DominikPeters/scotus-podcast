@@ -32,6 +32,16 @@ Also available in video form at https://www.youtube.com/@SCOTUSOralArgument
     <atom:link href="https://scotusstats.com/podcast/podcast.rss"
         rel="self" type="application/rss+xml" />
         <item>
+            <title>[25-246] Jouppi v. Alaska</title>
+            <description><![CDATA[<p>Oral argument for Jouppi v. Alaska, argued on December 01, 2026.</p>]]></description>
+            <enclosure url="https://podcast.scotusstats.com/2026/25-246.mp3" length="58025268" type="audio/mpeg"/>
+            <guid>scotus_2026_25-246_v0</guid>
+            <itunes:duration>7252</itunes:duration>
+            <itunes:season>2026</itunes:season>
+            <pubDate>Tue, 01 Dec 2026 10:00:00 -0400</pubDate>
+            <podcast:transcript url="https://podcast.scotusstats.com/2026/25-246.vtt" type="text/vtt" />
+        </item>
+    <item>
             <title>[25-183] Crowther v. Board of Regents of Univ. System of Georgia</title>
             <description><![CDATA[<p>Crowther v. Board of Regents of the University System of Georgia</p>
     <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-183">oyez.org</a> &middot; <a href="https://www.youtube.com/watch?v=xhwfYQxSoug">YouTube</a></p>
@@ -55,7 +65,7 @@ Also available in video form at https://www.youtube.com/@SCOTUSOralArgument
     <item>
             <title>[25-842] Wassily v. Blanche, Att’y Gen.</title>
             <description><![CDATA[<p>Wassily v. Blanche</p>
-    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-842.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-842">oyez.org</a></p>
+    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-842.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-842">oyez.org</a> &middot; <a href="https://www.youtube.com/watch?v=QUTWKwBh9jo">YouTube</a></p>
     <p>Argued on Nov 30, 2026.</p>
     <p>Petitioner: Tamer S. Wassily.<br>Respondent: Todd Blanche.</p>
     

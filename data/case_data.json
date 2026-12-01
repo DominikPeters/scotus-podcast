@@ -29682,7 +29682,226 @@
       "alignment_revision": "41deb4dee4867f2ff5b7e2f73ce1a3621f94ec5f4e9c93a1651df53b8b20d17c",
       "podcast_export_revision": "b823d590eba6969f9a8056a57564fc7dc87dc685d0563f2e94ca33c80f626d62",
       "vtt_url": "https://podcast.scotusstats.com/2026/25-842.vtt",
-      "artwork_url": "https://scotusstats.com/podcast/alignment/2026-11-30-25-842-argument-1-d5ac7b5d73558ec28e70d0e9a9fd489dcf6159e625a8c7193401f70038175186.jpg"
+      "artwork_url": "https://scotusstats.com/podcast/alignment/2026-11-30-25-842-argument-1-d5ac7b5d73558ec28e70d0e9a9fd489dcf6159e625a8c7193401f70038175186.jpg",
+      "youtube_url": "https://www.youtube.com/watch?v=QUTWKwBh9jo"
+    },
+    "25-246": {
+      "docket_number": "25-246",
+      "name": "Jouppi v. Alaska",
+      "argument_date": "2026-12-01",
+      "date_argued_timestamp": 1796083200,
+      "chapters": [
+        {
+          "title": "Samuel B. Gedge (for the Petitioner)",
+          "start": 0.12
+        },
+        {
+          "title": "Gedge - Justice Thomas",
+          "start": 202.9
+        },
+        {
+          "title": "Gedge - Justice Roberts",
+          "start": 255.62
+        },
+        {
+          "title": "Gedge - Justice Kagan",
+          "start": 422.34000000000003
+        },
+        {
+          "title": "Gedge - Justice Alito",
+          "start": 564.94
+        },
+        {
+          "title": "Gedge - Justice Jackson",
+          "start": 627.52
+        },
+        {
+          "title": "Gedge - Justice Kagan",
+          "start": 872.2
+        },
+        {
+          "title": "Gedge - Justice Kavanaugh",
+          "start": 988.7
+        },
+        {
+          "title": "Gedge - Justice Gorsuch",
+          "start": 1122.1399999999999
+        },
+        {
+          "title": "Gedge - Justice Kagan",
+          "start": 1265.78
+        },
+        {
+          "title": "Gedge - Justice Gorsuch",
+          "start": 1318.48
+        },
+        {
+          "title": "Gedge - Justice Barrett",
+          "start": 1429.0
+        },
+        {
+          "title": "Gedge - Justice Roberts",
+          "start": 1642.8799999999999
+        },
+        {
+          "title": "Gedge - Justice Alito",
+          "start": 1812.36
+        },
+        {
+          "title": "Gedge - Justice Sotomayor",
+          "start": 2349.2999999999997
+        },
+        {
+          "title": "Gedge - Justice Kagan",
+          "start": 2613.88
+        },
+        {
+          "title": "Gedge - Justice Gorsuch",
+          "start": 3020.2
+        },
+        {
+          "title": "Gedge - Justice Kavanaugh",
+          "start": 3168.42
+        },
+        {
+          "title": "Gedge - Justice Barrett",
+          "start": 3568.38
+        },
+        {
+          "title": "Gedge - Justice Jackson",
+          "start": 3807.44
+        },
+        {
+          "title": "J. Michael Connolly (for the Respondent)",
+          "start": 4284.08
+        },
+        {
+          "title": "Connolly - Justice Thomas",
+          "start": 4399.62
+        },
+        {
+          "title": "Connolly - Justice Jackson",
+          "start": 4677.96
+        },
+        {
+          "title": "Connolly - Justice Sotomayor",
+          "start": 4697.72
+        },
+        {
+          "title": "Connolly - Justice Gorsuch",
+          "start": 4876.22
+        },
+        {
+          "title": "Connolly - Justice Barrett",
+          "start": 5141.64
+        },
+        {
+          "title": "Connolly - Justice Kavanaugh",
+          "start": 5225.66
+        },
+        {
+          "title": "Connolly - Justice Sotomayor",
+          "start": 5406.900000000001
+        },
+        {
+          "title": "Connolly - Justice Kavanaugh",
+          "start": 5593.44
+        },
+        {
+          "title": "Connolly - Justice Jackson",
+          "start": 5688.28
+        },
+        {
+          "title": "Vivek Suri (for the United States, as amicus curiae, supporting the Respondent)",
+          "start": 5801.099999999999
+        },
+        {
+          "title": "Suri - Justice Thomas",
+          "start": 5857.099999999999
+        },
+        {
+          "title": "Suri - Justice Kagan",
+          "start": 5982.639999999999
+        },
+        {
+          "title": "Suri - Justice Sotomayor",
+          "start": 6077.42
+        },
+        {
+          "title": "Suri - Justice Kagan",
+          "start": 6087.52
+        },
+        {
+          "title": "Suri - Justice Gorsuch",
+          "start": 6108.52
+        },
+        {
+          "title": "Suri - Justice Kagan",
+          "start": 6222.9400000000005
+        },
+        {
+          "title": "Suri - Justice Sotomayor",
+          "start": 6256.56
+        },
+        {
+          "title": "Suri - Justice Kavanaugh",
+          "start": 6361.04
+        },
+        {
+          "title": "Suri - Justice Gorsuch",
+          "start": 6373.22
+        },
+        {
+          "title": "Suri - Justice Kavanaugh",
+          "start": 6376.200000000001
+        },
+        {
+          "title": "Suri - Justice Gorsuch",
+          "start": 6384.56
+        },
+        {
+          "title": "Suri - Justice Roberts",
+          "start": 6503.32
+        },
+        {
+          "title": "Suri - Justice Alito",
+          "start": 6560.48
+        },
+        {
+          "title": "Suri - Justice Sotomayor",
+          "start": 6756.04
+        },
+        {
+          "title": "Suri - Justice Kagan",
+          "start": 6840.4800000000005
+        },
+        {
+          "title": "Suri - Justice Kavanaugh",
+          "start": 6958.36
+        },
+        {
+          "title": "Suri - Justice Jackson",
+          "start": 7005.78
+        },
+        {
+          "title": "Samuel B. Gedge (for the Petitioner)",
+          "start": 7076.18
+        }
+      ],
+      "mp3_length": 7252,
+      "mp3_size": 58025268,
+      "source": "scotus",
+      "audio_source": "scotus",
+      "audio_sha256": "1790d577eda5ff839307b85eab574c9582a85197e46074cd9d9513a6783e8716",
+      "alignment_source": "scotus_ctc",
+      "alignment_revision": "85c7394763e121cc0a1ef5225bb8025aeeeac81711e3e3270786a47fe56898f8",
+      "media_revision": "85c7394763e121cc0a1ef5225bb8025aeeeac81711e3e3270786a47fe56898f8",
+      "podcast_export_revision": "07c1d426d218d1cef8104640a32500b8f5c351786f3fb4cc35e73b0a6fc26dbd",
+      "description": "<p>Oral argument for Jouppi v. Alaska, argued on December 01, 2026.</p>",
+      "description_source": "scotus",
+      "b2_url": "https://podcast.scotusstats.com/2026/25-246.mp3",
+      "media_uploaded_revision": "85c7394763e121cc0a1ef5225bb8025aeeeac81711e3e3270786a47fe56898f8",
+      "vtt_url": "https://podcast.scotusstats.com/2026/25-246.vtt"
     }
   }
 }
