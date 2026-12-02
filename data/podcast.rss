@@ -32,8 +32,40 @@ Also available in video form at https://www.youtube.com/@SCOTUSOralArgument
     <atom:link href="https://scotusstats.com/podcast/podcast.rss"
         rel="self" type="application/rss+xml" />
         <item>
+            <title>[25-238] Viramontes v. Cook County</title>
+            <description><![CDATA[<p>Viramontes v. Cook County, Illinois</p>
+    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-238">oyez.org</a></p>
+    <p>Argued on Dec 2, 2026.</p>
+    <p>Petitioner: Cutberto Viramontes.<br>Respondent: Cook County, Illinois.</p>
+    
+    <p><b>Facts of the case (from oyez.org)</b></p>
+    <p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>
+<p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban—Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>
+<p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>
+
+    <p><b>Question</b></p>
+    <p>Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?</p>]]></description>
+            <enclosure url="https://podcast.scotusstats.com/2026/25-238.mp3" length="65592681" type="audio/mpeg"/>
+            <guid>scotus_2026_25-238_v0</guid>
+            <itunes:duration>8198</itunes:duration>
+            <itunes:season>2026</itunes:season>
+            <pubDate>Wed, 02 Dec 2026 10:00:00 -0400</pubDate>
+            <podcast:transcript url="https://podcast.scotusstats.com/2026/25-238.vtt" type="text/vtt" />
+        </item>
+    <item>
             <title>[25-246] Jouppi v. Alaska</title>
-            <description><![CDATA[<p>Oral argument for Jouppi v. Alaska, argued on December 01, 2026.</p>]]></description>
+            <description><![CDATA[<p>Jouppi v. Alaska</p>
+    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-246.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-246">oyez.org</a></p>
+    <p>Argued on Dec 1, 2026.</p>
+    <p>Petitioner: Kenneth J. Jouppi.<br>Respondent: Alaska.</p>
+    
+    <p><b>Facts of the case (from oyez.org)</b></p>
+    <p>In the 1980s, Alaska authorized communities to vote to ban alcohol entirely, making it a state crime to knowingly transport alcohol into such a community. Under state law, using an aircraft to bring in the alcohol triggers mandatory forfeiture of that aircraft, regardless of the quantity of alcohol involved or whether the offender is a first-time misdemeanor defendant.</p>
+<p>Ken Jouppi is a bush pilot who ran a one-man air-taxi service in Alaska using a 1969 Cessna airplane worth approximately $95,000. On April 3, 2012, he was scheduled to fly a passenger from Fairbanks to Beaver, a village that prohibits the sale, importation, and possession of alcohol. The passenger had packed several cases of beer in her luggage as a birthday gift for her husband, who worked in Beaver. When state troopers searched the plane before departure, they found the beer. Jouppi said he had no knowledge of the alcohol; troopers maintained that at least one six-pack of Budweiser was visible in a shopping bag. Jouppi and his company were convicted of the misdemeanor offense of knowingly transporting alcohol into an alcohol-restricted community. The trial judge sentenced Jouppi to the statutory minimum — a $1,500 fine and three days in jail — and the State also sought forfeiture of the airplane.</p>
+<p>The trial court initially found the forfeiture not authorized by statute, but the Alaska Court of Appeals reversed. On remand, the trial court found the forfeiture unconstitutionally excessive under the Eighth Amendment. The Alaska Court of Appeals vacated that ruling and ordered additional fact-finding, but the Alaska Supreme Court resolved the issue without further fact-finding and ruled against Jouppi.</p>
+
+    <p><b>Question</b></p>
+    <p>Must courts assess a specific defendant’s actual conduct, rather than the general nature of the offense, when deciding whether a fine or forfeiture is unconstitutionally excessive?</p>]]></description>
             <enclosure url="https://podcast.scotusstats.com/2026/25-246.mp3" length="58025268" type="audio/mpeg"/>
             <guid>scotus_2026_25-246_v0</guid>
             <itunes:duration>7252</itunes:duration>
