@@ -30098,6 +30098,202 @@
       "media_uploaded_revision": "824d4d62d6c36c37608d1e25eb044cbf066476c2dc815d0ed55a65d2e3d6073b",
       "vtt_url": "https://podcast.scotusstats.com/2026/25-238.vtt",
       "artwork_url": "https://scotusstats.com/podcast/alignment/2026-12-02-25-238-argument-1-705b9880d8097577673ede5689641be2d1f79cf24b5dd0ded593d9e3ef31a794.jpg"
+    },
+    "25-840": {
+      "docket_number": "25-840",
+      "name": "International Partners for Ethical Care, Inc. v. Ferguson",
+      "argument_date": "2026-12-07",
+      "date_argued_timestamp": 1796601600,
+      "chapters": [
+        {
+          "title": "Gene C. Schaerr (for the Petitioners)",
+          "start": 0.2
+        },
+        {
+          "title": "Schaerr - Justice Thomas",
+          "start": 145.08
+        },
+        {
+          "title": "Schaerr - Justice Roberts",
+          "start": 225.01999999999998
+        },
+        {
+          "title": "Schaerr - Justice Barrett",
+          "start": 265.78
+        },
+        {
+          "title": "Schaerr - Justice Sotomayor",
+          "start": 330.91999999999996
+        },
+        {
+          "title": "Schaerr - Justice Roberts",
+          "start": 679.28
+        },
+        {
+          "title": "Schaerr - Justice Sotomayor",
+          "start": 698.12
+        },
+        {
+          "title": "Schaerr - Justice Kagan",
+          "start": 709.5799999999999
+        },
+        {
+          "title": "Schaerr - Justice Alito",
+          "start": 1040.1399999999999
+        },
+        {
+          "title": "Schaerr - Justice Sotomayor",
+          "start": 1318.42
+        },
+        {
+          "title": "Schaerr - Justice Kavanaugh",
+          "start": 1544.96
+        },
+        {
+          "title": "Schaerr - Justice Barrett",
+          "start": 1867.46
+        },
+        {
+          "title": "Schaerr - Justice Jackson",
+          "start": 2253.9
+        },
+        {
+          "title": "Harry Graver (for the United States, as amicus curiae, supporting the Petitioners)",
+          "start": 2706.98
+        },
+        {
+          "title": "Graver - Justice Thomas",
+          "start": 2765.88
+        },
+        {
+          "title": "Graver - Justice Sotomayor",
+          "start": 2800.1
+        },
+        {
+          "title": "Graver - Justice Kagan",
+          "start": 2843.2200000000003
+        },
+        {
+          "title": "Graver - Justice Gorsuch",
+          "start": 3033.7999999999997
+        },
+        {
+          "title": "Graver - Justice Jackson",
+          "start": 3077.8399999999997
+        },
+        {
+          "title": "Graver - Justice Barrett",
+          "start": 3225.96
+        },
+        {
+          "title": "Graver - Justice Sotomayor",
+          "start": 3381.38
+        },
+        {
+          "title": "Graver - Justice Kagan",
+          "start": 3486.8399999999997
+        },
+        {
+          "title": "Graver - Justice Kavanaugh",
+          "start": 3563.6
+        },
+        {
+          "title": "Graver - Justice Barrett",
+          "start": 3812.16
+        },
+        {
+          "title": "Graver - Justice Jackson",
+          "start": 3966.96
+        },
+        {
+          "title": "Noah G. Purcell (for the Respondents)",
+          "start": 4232.1
+        },
+        {
+          "title": "Purcell - Justice Thomas",
+          "start": 4349.42
+        },
+        {
+          "title": "Purcell - Justice Roberts",
+          "start": 4474.36
+        },
+        {
+          "title": "Purcell - Justice Gorsuch",
+          "start": 4652.740000000001
+        },
+        {
+          "title": "Purcell - Justice Alito",
+          "start": 4915.44
+        },
+        {
+          "title": "Purcell - Justice Jackson",
+          "start": 5268.2
+        },
+        {
+          "title": "Purcell - Justice Kagan",
+          "start": 5368.759999999999
+        },
+        {
+          "title": "Purcell - Justice Kavanaugh",
+          "start": 5564.4
+        },
+        {
+          "title": "Purcell - Justice Barrett",
+          "start": 5782.86
+        },
+        {
+          "title": "Purcell - Justice Sotomayor",
+          "start": 5995.36
+        },
+        {
+          "title": "Purcell - Justice Roberts",
+          "start": 6071.88
+        },
+        {
+          "title": "Purcell - Justice Alito",
+          "start": 6200.22
+        },
+        {
+          "title": "Purcell - Justice Sotomayor",
+          "start": 6561.84
+        },
+        {
+          "title": "Purcell - Justice Gorsuch",
+          "start": 6700.62
+        },
+        {
+          "title": "Purcell - Justice Kavanaugh",
+          "start": 7027.52
+        },
+        {
+          "title": "Purcell - Justice Barrett",
+          "start": 7205.54
+        },
+        {
+          "title": "Purcell - Justice Jackson",
+          "start": 7308.16
+        },
+        {
+          "title": "Gene C. Schaerr (for the Petitioners)",
+          "start": 7572.759999999999
+        }
+      ],
+      "mp3_length": 7771,
+      "mp3_size": 62174590,
+      "source": "scotus",
+      "audio_source": "scotus",
+      "audio_sha256": "6751f59d6f91ae490d9000304ac7c16e69724e43f92faea2cf0176f68a177fb4",
+      "alignment_source": "scotus_ctc",
+      "alignment_revision": "bb3bb3236c330e911f53718dc5b83668fcc0666dd85b455f2e7cd1783064e406",
+      "media_revision": "bb3bb3236c330e911f53718dc5b83668fcc0666dd85b455f2e7cd1783064e406",
+      "podcast_export_revision": "b2627953b5be919905645e5bb96ee9083d1a1468ca0cc365b4780f4dd7bd129b",
+      "description": "<p>International Partners for Ethical Care, Inc. v. Ferguson</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/25-840.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/25-840\">oyez.org</a></p>\n    <p>Argued on Dec 7, 2026.</p>\n    <p>Petitioner: International Partners for Ethical Care, Inc.<br>Respondent: Bob Ferguson.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>Washington State historically required licensed youth shelters to notify parents within 72 hours whenever a runaway minor arrived at their facility, including the child\u2019s exact location, physical and emotional condition, and the circumstances of arrival. Parents could then retrieve their child immediately. The only exception to that notification requirement arose when informing parents would expose the minor to abuse or neglect.</p>\n<p>In 2023, Washington enacted two laws\u2014Senate Bill 5599 and House Bill 1406\u2014that fundamentally changed this framework. The amendments added a second exception to the parental-notification requirement: whenever a runaway minor is \u201cseeking or receiving protected health care services,\u201d which the legislature defined to include \u201cgender-affirming treatment.\u201d Under the amended law, a shelter receiving such a child must notify the state Department of Children, Youth, and Families (DCYF) instead of the parents. DCYF must then make only a \u201cgood faith attempt\u201d to contact parents\u2014which, under implementing policy, means asking the child whether to provide parental contact information\u2014and must offer to refer the minor for \u201cappropriate behavioral health services\u201d without any required parental involvement. The law sets no timeline for reunification in the gender-affirming-care scenario, and parents receive no information about the child\u2019s location or condition.</p>\n<p>The petitioners are five sets of parents proceeding under pseudonyms, all Washington residents whose children experience gender dysphoria and who refuse to affirm a gender identity contrary to their children\u2019s biological sex. Most of the parents discovered their children had already been socially transitioned at school without their knowledge. One family\u2019s child had previously run away from home. Others faced explicit threats\u2014from older siblings or community members\u2014to take their gender-dysphoric children to \u201csafe places\u201d that would affirm a cross-sex identity. Because of the new laws, the parents allege concrete present harms: one mother stopped disciplining her daughter for fear of provoking a runaway situation that would trigger the statute; another parent ceased using her daughter\u2019s given name in public to avoid conflict; and two parents stopped discussing gender with or near their daughter entirely.</p>\n<p>The parents sued Washington state officials in the Western District of Washington shortly after the laws took effect, arguing the statutes violated their constitutional rights to direct their children\u2019s upbringing, refuse medical treatment on their children\u2019s behalf, raise their children consistent with their religious faith, and speak freely on matters of gender. After the parents filed a First Amended Complaint in November 2023, the district court dismissed the action with prejudice for lack of standing in May 2024, and the U.S. Court of Appeals for the Ninth Circuit affirmed in July 2025, with the court denying rehearing en banc in December 2025 over the dissents of three judges who concluded the parents had adequately alleged both present and future injuries sufficient to confer standing.</p>\n\n    <p><b>Question</b></p>\n    <p>Do parents have standing to challenge state laws that provide for alternative notification procedures when a runaway minor seeks gender-affirming care, rather than standard parental notification protocols?</p>\n\n    ",
+      "description_source": "oyez",
+      "description_version": "v1",
+      "oyez_metadata_sha256": "5bc256e12ced405ceda8d72285cc5c4f6c035f272953323192c80dce7bb77932",
+      "b2_url": "https://podcast.scotusstats.com/2026/25-840.mp3",
+      "media_uploaded_revision": "bb3bb3236c330e911f53718dc5b83668fcc0666dd85b455f2e7cd1783064e406",
+      "vtt_url": "https://podcast.scotusstats.com/2026/25-840.vtt"
     }
   }
 }
