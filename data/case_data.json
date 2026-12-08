@@ -30296,6 +30296,242 @@
       "vtt_url": "https://podcast.scotusstats.com/2026/25-840.vtt",
       "artwork_url": "https://scotusstats.com/podcast/alignment/2026-12-07-25-840-argument-1-44a747bd3c9b2f6adaf735bb2650a034da8456171fd79375ecfd1ac15dc88e35.jpg",
       "youtube_url": "https://www.youtube.com/watch?v=YDHdPdGPuw8"
+    },
+    "25-1017": {
+      "docket_number": "25-1017",
+      "name": "Republican National Committee v. Mi Familia Vota",
+      "argument_date": "2026-12-08",
+      "date_argued_timestamp": 1796688000,
+      "chapters": [
+        {
+          "title": "Gilbert C. Dickey (for the Petitioner)",
+          "start": 0.42
+        },
+        {
+          "title": "Dickey - Justice Thomas",
+          "start": 122.8
+        },
+        {
+          "title": "Dickey - Justice Kagan",
+          "start": 168.26
+        },
+        {
+          "title": "Dickey - Justice Alito",
+          "start": 295.1
+        },
+        {
+          "title": "Dickey - Justice Kagan",
+          "start": 311.1
+        },
+        {
+          "title": "Dickey - Justice Alito",
+          "start": 322.58
+        },
+        {
+          "title": "Dickey - Justice Roberts",
+          "start": 347.32
+        },
+        {
+          "title": "Dickey - Justice Sotomayor",
+          "start": 357.3
+        },
+        {
+          "title": "Dickey - Justice Kagan",
+          "start": 448.18
+        },
+        {
+          "title": "Dickey - Justice Jackson",
+          "start": 620.0999999999999
+        },
+        {
+          "title": "Dickey - Justice Sotomayor",
+          "start": 819.8800000000001
+        },
+        {
+          "title": "Dickey - Justice Gorsuch",
+          "start": 1628.3
+        },
+        {
+          "title": "Dickey - Justice Kavanaugh",
+          "start": 1687.16
+        },
+        {
+          "title": "Dickey - Justice Barrett",
+          "start": 1972.58
+        },
+        {
+          "title": "Dickey - Justice Jackson",
+          "start": 2245.74
+        },
+        {
+          "title": "Hashim M. Mooppan (for Respondent United States, supporting the Petitioner)",
+          "start": 2763.52
+        },
+        {
+          "title": "Mooppan - Justice Thomas",
+          "start": 2821.94
+        },
+        {
+          "title": "Mooppan - Justice Kagan",
+          "start": 2848.28
+        },
+        {
+          "title": "Mooppan - Justice Gorsuch",
+          "start": 3004.0400000000004
+        },
+        {
+          "title": "Mooppan - Justice Kagan",
+          "start": 3033.0400000000004
+        },
+        {
+          "title": "Mooppan - Justice Gorsuch",
+          "start": 3154.08
+        },
+        {
+          "title": "Mooppan - Justice Jackson",
+          "start": 3268.88
+        },
+        {
+          "title": "Mooppan - Justice Barrett",
+          "start": 3370.9199999999996
+        },
+        {
+          "title": "Mooppan - Justice Jackson",
+          "start": 3459.7
+        },
+        {
+          "title": "Mooppan - Justice Gorsuch",
+          "start": 3524.2799999999997
+        },
+        {
+          "title": "Mooppan - Justice Thomas",
+          "start": 3680.16
+        },
+        {
+          "title": "Mooppan - Justice Alito",
+          "start": 3730.3199999999997
+        },
+        {
+          "title": "Mooppan - Justice Sotomayor",
+          "start": 3885.94
+        },
+        {
+          "title": "Mooppan - Justice Kagan",
+          "start": 4148.88
+        },
+        {
+          "title": "Mooppan - Justice Gorsuch",
+          "start": 4529.68
+        },
+        {
+          "title": "Mooppan - Justice Kavanaugh",
+          "start": 4621.2
+        },
+        {
+          "title": "Mooppan - Justice Barrett",
+          "start": 4864.0
+        },
+        {
+          "title": "Mooppan - Justice Jackson",
+          "start": 4900.48
+        },
+        {
+          "title": "Danielle M. Lang (for the Respondents)",
+          "start": 5135.62
+        },
+        {
+          "title": "Lang - Justice Thomas",
+          "start": 5277.76
+        },
+        {
+          "title": "Lang - Justice Roberts",
+          "start": 5428.44
+        },
+        {
+          "title": "Lang - Justice Jackson",
+          "start": 5546.139999999999
+        },
+        {
+          "title": "Lang - Justice Alito",
+          "start": 5706.459999999999
+        },
+        {
+          "title": "Lang - Justice Gorsuch",
+          "start": 5775.62
+        },
+        {
+          "title": "Lang - Justice Kagan",
+          "start": 5889.12
+        },
+        {
+          "title": "Lang - Justice Gorsuch",
+          "start": 5909.7
+        },
+        {
+          "title": "Lang - Justice Alito",
+          "start": 5925.74
+        },
+        {
+          "title": "Lang - Justice Gorsuch",
+          "start": 6244.74
+        },
+        {
+          "title": "Lang - Justice Jackson",
+          "start": 6403.12
+        },
+        {
+          "title": "Lang - Justice Roberts",
+          "start": 6528.44
+        },
+        {
+          "title": "Lang - Justice Sotomayor",
+          "start": 6619.68
+        },
+        {
+          "title": "Lang - Justice Roberts",
+          "start": 6692.64
+        },
+        {
+          "title": "Lang - Justice Barrett",
+          "start": 6807.719999999999
+        },
+        {
+          "title": "Lang - Justice Alito",
+          "start": 7006.54
+        },
+        {
+          "title": "Lang - Justice Sotomayor",
+          "start": 7225.96
+        },
+        {
+          "title": "Lang - Justice Kavanaugh",
+          "start": 7429.46
+        },
+        {
+          "title": "Lang - Justice Jackson",
+          "start": 7601.86
+        },
+        {
+          "title": "Gilbert C. Dickey (for the Petitioner)",
+          "start": 7707.88
+        }
+      ],
+      "mp3_length": 7822,
+      "mp3_size": 62583424,
+      "source": "scotus",
+      "audio_source": "scotus",
+      "audio_sha256": "fe71ccd6aa2d4133a4f5a184ca9122cb0c9b3751ffc99c723e3e49f42586b496",
+      "alignment_source": "scotus_ctc",
+      "alignment_revision": "ba8e4be4005bf16d08e815a504d702ded8166355a13486ae28f619568202fcd9",
+      "media_revision": "ba8e4be4005bf16d08e815a504d702ded8166355a13486ae28f619568202fcd9",
+      "podcast_export_revision": "ace985412df26472d07c9983662eb2480ee531b75bbb4a8a009639c470fa7a64",
+      "description": "<p>Republican National Committee v. Mi Familia Vota</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/25-1017\">oyez.org</a></p>\n    <p>Argued on Dec 8, 2026.</p>\n    <p>Petitioner: Republican National Committee.<br>Respondent: Mi Familia Vota.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>Arizona has required U.S. citizenship as a qualification to vote since statehood in 1912. In 2004, Arizona voters passed Proposition 200, which required voter-registration applicants to provide satisfactory documentary proof of citizenship. That requirement reached the Supreme Court in Arizona v. Inter Tribal Council of Arizona (2013), where the Court held the National Voter Registration Act (NVRA) preempted Arizona\u2019s demand that proof of citizenship accompany the federal voter-registration form, but the Court simultaneously recognized that state-developed registration forms may require information the federal form does not, including proof of citizenship.</p>\n<p>Seizing on that opening, Arizona\u2019s legislature enacted H.B. 2492 and H.B. 2243 in 2022, which required applicants using the state registration form to submit documentary proof of citizenship (such as a birth certificate, passport, or driver\u2019s license) and directed county recorders to reject state forms lacking that documentation. The 2022 laws also required county recorders to periodically cross-check citizenship databases and cancel the registrations of any individuals confirmed to be non-citizens. A separate wrinkle arose from a 2018 consent decree (the LULAC decree) in which a prior Arizona Secretary of State and the Maricopa County Recorder had agreed, without any finding of a federal violation, to register state-form applicants lacking proof of citizenship as either full-ballot or federal-only voters depending on whether citizenship could be confirmed through motor vehicle records.</p>\n<p>The district court retained jurisdiction over the LULAC decree only until December 31, 2020, and the decree bound only those two officials. Eight groups of plaintiffs\u2014including the Democratic National Committee, the Arizona Democratic Party, the federal government, and several nonprofit organizations\u2014filed consolidated pre-enforcement challenges to Arizona\u2019s 2022 laws in the U.S. District Court for the District of Arizona, arguing the laws violated the NVRA, the LULAC consent decree, the Civil Rights Act, and the Equal Protection Clause; the Republican National Committee intervened as a defendant. The district court ruled largely for plaintiffs, enjoining Arizona\u2019s proof-of-citizenship requirement for state-form applicants (relying on the LULAC consent decree) and holding that the NVRA\u2019s 90-day quiet period barred Arizona from systematically canceling noncitizen registrations within 90 days of a federal election.</p>\n<p>The RNC and Arizona legislative leaders appealed to the U.S. Court of Appeals for the Ninth Circuit, which affirmed the district court\u2019s injunction in a divided panel opinion issued February 25, 2025, and denied rehearing en banc on September 22, 2025; the Supreme Court had previously granted a partial emergency stay allowing Arizona to enforce its proof-of-citizenship requirement for state-form applicants during the pendency of the litigation.</p>\n\n    <p><b>Question</b></p>\n    <p>Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of non-citizens within 90 days of a federal election?</p>\n\n    ",
+      "description_source": "oyez",
+      "description_version": "v1",
+      "oyez_metadata_sha256": "f35ba69a5ddc29afa1791115d0a6e465f1946d5e7bda8b47835570be0ddbdf1c",
+      "b2_url": "https://podcast.scotusstats.com/2026/25-1017.mp3",
+      "media_uploaded_revision": "ba8e4be4005bf16d08e815a504d702ded8166355a13486ae28f619568202fcd9",
+      "vtt_url": "https://podcast.scotusstats.com/2026/25-1017.vtt"
     }
   }
 }
