@@ -1,6 +1,6 @@
 from get_youtube import get_from_youtube
 from get_scotus_website import get_from_scotus_website
-from get_oyez import get_from_oyez,send_email
+from get_oyez import get_from_oyez
 from get_alignment import get_from_alignment
 from upload_podcast import build_podcast
 
@@ -101,7 +101,7 @@ stream_handler.setLevel(logging.INFO)
 logger.addHandler(stream_handler)
 
 try:
-    alignment_updates=get_from_alignment()
+    get_from_alignment()
     for provider in (get_from_scotus_website,get_from_oyez):
         try:provider()
         except Exception:logger.exception('Provider update failed; publishing available valid episodes')
@@ -109,9 +109,6 @@ try:
     build_podcast()
     build_podcast(spotify=True)
     shorten_commit_message()
-    for update in alignment_updates:
-        try:send_email('Chapters available for '+update['recording'],'The podcast episode now has chapters and a transcript using the official Court recording and our alignment.')
-        except Exception:logger.exception('Chapter notification failed; episode publication succeeded')
 except Exception as e:
     logging.exception(e)
     raise e
