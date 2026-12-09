@@ -32,6 +32,47 @@ Also available in video form at https://www.youtube.com/@SCOTUSOralArgument
     <atom:link href="https://scotusstats.com/podcast/podcast.rss"
         rel="self" type="application/rss+xml" />
         <item>
+            <title>[25-965] Grand v. City of University Heights</title>
+            <description><![CDATA[<p>Grand v. City of University Heights, Ohio</p>
+    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-965.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-965">oyez.org</a></p>
+    <p>Argued on Dec 9, 2026.</p>
+    <p>Petitioner: Daniel Grand.<br>Respondent: City of University Heights, Ohio.</p>
+    
+    <p><b>Facts of the case (from oyez.org)</b></p>
+    <p>Daniel Grand, an observant Orthodox Jew, purchased a home in University Heights, Ohio in 2019. Because Orthodox Jewish practice prohibits driving on the Sabbath and High Holidays, Grand could not easily travel to nearby synagogues. His faith also requires adult males to pray in a minyan, a quorum of at least ten adult males. In January 2021, Grand emailed roughly a dozen community members proposing to host a minyan in a single room of his home on the Sabbath and High Holidays. The gatherings would involve no structural changes, no signage, no amplification, and no traffic, since participants would walk. A neighbor complained to Mayor Michael Dylan Brennan, who immediately contacted City Law Director Luke McConville. Within hours, McConville issued a cease-and-desist order (CADO) directing Grand to stop using his home as a place of religious assembly or as a synagogue without first obtaining a special use permit (SUP). The CADO threatened building code citations and additional legal remedies for non-compliance, defined neither “shul” nor “place of religious assembly,” set no maximum number of permissible attendees, and provided no procedure to stay its effect pending review.</p>
+<p>Grand applied for an SUP, but the City unexpectedly converted the hearing to a “quasi-judicial” format—apparently for the first time in city history—which locked the evidentiary record at the outset and blocked Grand from submitting additional materials. Facing this hostile process and unable to supplement his application, Grand withdrew it. Mayor Brennan then issued a public pronouncement warning that any activities “consistent with” those of a house of worship still required an SUP, that the City had previously sued and obtained a permanent injunction against another home-based Jewish prayer group, and that neighbors should report any suspicious activity at Grand's address for enforcement. Grand sued the City of University Heights and several officials in the district court, asserting First Amendment free exercise, free speech, and assembly violations, along with RLUIPA and due process claims.</p>
+<p>The district court granted summary judgment to the defendants and dismissed the core constitutional and RLUIPA claims without prejudice for lack of ripeness, concluding that no final land-use decision existed. The U.S. Court of Appeals for the Sixth Circuit affirmed, holding that Grand had “misapprehended” the nature of the CADO and that his claims remained unripe absent a final determination from the planning commission, without separately analyzing whether the CADO and Mayor Brennan’s post-withdrawal pronouncement independently chilled Grand’s First Amendment rights.</p>
+
+    <p><b>Question</b></p>
+    <p>Does the First Amendment’s chilling-effect doctrine allow a plaintiff to bring a lawsuit based on government threats that deterred religious exercise and assembly, even without a final land-use decision from the government?</p>]]></description>
+            <enclosure url="https://podcast.scotusstats.com/2026/25-965.mp3" length="35041670" type="audio/mpeg"/>
+            <guid>scotus_2026_25-965_v0</guid>
+            <itunes:duration>4379</itunes:duration>
+            <itunes:season>2026</itunes:season>
+            <pubDate>Wed, 09 Dec 2026 10:00:00 -0400</pubDate>
+            <podcast:transcript url="https://podcast.scotusstats.com/2026/25-965.vtt" type="text/vtt" />
+        </item>
+    <item>
+            <title>[26-426] Dept. of Homeland Security v. D. V. D.</title>
+            <description><![CDATA[<p>Department of Homeland Security v. D. V. D.</p>
+    <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/26-426">oyez.org</a></p>
+    <p>Argued on Dec 9, 2026.</p>
+    <p>Petitioner: Department of Homeland Security.<br>Respondent: D. V. D.</p>
+    
+    <p><b>Facts of the case (from oyez.org)</b></p>
+    <p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders — what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>
+<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 — together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal — generally within 24 hours or less — but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>
+<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>
+
+    <p><b>Question</b></p>
+    <p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>]]></description>
+            <enclosure url="https://podcast.scotusstats.com/2026/26-426.mp3" length="47597587" type="audio/mpeg"/>
+            <guid>scotus_2026_26-426_v0</guid>
+            <itunes:duration>5948</itunes:duration>
+            <itunes:season>2026</itunes:season>
+            <pubDate>Wed, 09 Dec 2026 10:00:00 -0400</pubDate>
+        </item>
+    <item>
             <title>[25-1017] Republican National Committee v. Mi Familia Vota</title>
             <description><![CDATA[<p>Republican National Committee v. Mi Familia Vota</p>
     <p><a href="None">Justia</a> &middot; <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html">Docket</a> &middot; <a href="https://www.oyez.org/cases/2026/25-1017">oyez.org</a></p>
@@ -90,6 +131,7 @@ Also available in video form at https://www.youtube.com/@SCOTUSOralArgument
     <p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>
 <p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban—Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>
 <p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>
+
 
     <p><b>Question</b></p>
     <p>Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?</p>]]></description>

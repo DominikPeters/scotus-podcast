@@ -30091,10 +30091,10 @@
       "alignment_revision": "824d4d62d6c36c37608d1e25eb044cbf066476c2dc815d0ed55a65d2e3d6073b",
       "media_revision": "824d4d62d6c36c37608d1e25eb044cbf066476c2dc815d0ed55a65d2e3d6073b",
       "podcast_export_revision": "eb3183c95d81b98715d6f66c200b18097c4a0e8d8e0232949c2d9f58faecca77",
-      "description": "<p>Viramontes v. Cook County, Illinois</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/25-238\">oyez.org</a></p>\n    <p>Argued on Dec 2, 2026.</p>\n    <p>Petitioner: Cutberto Viramontes.<br>Respondent: Cook County, Illinois.</p>\n    <p>Advocates: <ul><li>Peter A. Patterson (for the Petitioners)</li>\n<li>D. John Sauer (for the United States, as amicus curiae, supporting the Petitioners)</li>\n<li>Elizabeth B. Prelogar (for the Respondents)</li></ul></p>\n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>\n<p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban\u2014Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>\n<p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>\n\n    <p><b>Question</b></p>\n    <p>Does the Second Amendment protect an individual\u2019s right to own AR-15-style and similar semiautomatic rifles?</p>\n\n    ",
+      "description": "<p>Viramontes v. Cook County, Illinois</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/25-238\">oyez.org</a></p>\n    <p>Argued on Dec 2, 2026.</p>\n    <p>Petitioner: Cutberto Viramontes.<br>Respondent: Cook County, Illinois.</p>\n    <p>Advocates: <ul><li>Peter A. Patterson (for the Petitioners)</li>\n<li>D. John Sauer (for the United States, as amicus curiae, supporting the Petitioners)</li>\n<li>Elizabeth B. Prelogar (for the Respondents)</li></ul></p>\n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.</p>\n<p>Cutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban\u2014Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.</p>\n<p>Viramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.</p>\n\n\n    <p><b>Question</b></p>\n    <p>Does the Second Amendment protect an individual\u2019s right to own AR-15-style and similar semiautomatic rifles?</p>\n\n\n    ",
       "description_source": "oyez",
       "description_version": "v1",
-      "oyez_metadata_sha256": "57e3b4d90d0b055f6f584c522252ae07facac4a5000e5ca4326cdd9f62fc5bff",
+      "oyez_metadata_sha256": "8473bd936eff09eccdfb75d1bc84e23d6acf11baac4f24fe683394aaacd5b133",
       "b2_url": "https://podcast.scotusstats.com/2026/25-238.mp3",
       "media_uploaded_revision": "824d4d62d6c36c37608d1e25eb044cbf066476c2dc815d0ed55a65d2e3d6073b",
       "vtt_url": "https://podcast.scotusstats.com/2026/25-238.vtt",
@@ -30534,6 +30534,181 @@
       "media_uploaded_revision": "ba8e4be4005bf16d08e815a504d702ded8166355a13486ae28f619568202fcd9",
       "vtt_url": "https://podcast.scotusstats.com/2026/25-1017.vtt",
       "artwork_url": "https://scotusstats.com/podcast/alignment/2026-12-08-25-1017-argument-1-4e695183b26cd13a5b81090ec95ca31cf953fbd6162cafe4d38429c1fd7725c6.jpg"
+    },
+    "25-965": {
+      "docket_number": "25-965",
+      "name": "Grand v. City of University Heights",
+      "argument_date": "2026-12-09",
+      "date_argued_timestamp": 1796774400,
+      "chapters": [
+        {
+          "title": "E. Joshua Rosenkranz (for the Petitioner)",
+          "start": 0.18
+        },
+        {
+          "title": "Rosenkranz - Justice Thomas",
+          "start": 148.06
+        },
+        {
+          "title": "Rosenkranz - Justice Sotomayor",
+          "start": 229.64000000000001
+        },
+        {
+          "title": "Rosenkranz - Justice Gorsuch",
+          "start": 417.84
+        },
+        {
+          "title": "Rosenkranz - Justice Kavanaugh",
+          "start": 576.44
+        },
+        {
+          "title": "Rosenkranz - Justice Kagan",
+          "start": 712.6600000000001
+        },
+        {
+          "title": "Rosenkranz - Justice Kavanaugh",
+          "start": 813.1
+        },
+        {
+          "title": "Rosenkranz - Justice Jackson",
+          "start": 881.22
+        },
+        {
+          "title": "Rosenkranz - Justice Roberts",
+          "start": 1084.48
+        },
+        {
+          "title": "Rosenkranz - Justice Alito",
+          "start": 1496.84
+        },
+        {
+          "title": "Rosenkranz - Justice Sotomayor",
+          "start": 1707.22
+        },
+        {
+          "title": "Rosenkranz - Justice Kagan",
+          "start": 1763.1999999999998
+        },
+        {
+          "title": "Rosenkranz - Justice Gorsuch",
+          "start": 1969.38
+        },
+        {
+          "title": "Rosenkranz - Justice Jackson",
+          "start": 2132.0800000000004
+        },
+        {
+          "title": "Aaron Z. Roper (for the United States, as amicus curiae, supporting the Petitioner)",
+          "start": 2413.02
+        },
+        {
+          "title": "Roper - Justice Thomas",
+          "start": 2474.3799999999997
+        },
+        {
+          "title": "Roper - Justice Jackson",
+          "start": 2588.2599999999998
+        },
+        {
+          "title": "Roper - Justice Gorsuch",
+          "start": 2716.86
+        },
+        {
+          "title": "Roper - Justice Alito",
+          "start": 2755.82
+        },
+        {
+          "title": "Roper - Justice Gorsuch",
+          "start": 2770.28
+        },
+        {
+          "title": "Roper - Justice Alito",
+          "start": 2838.1600000000003
+        },
+        {
+          "title": "Roper - Justice Jackson",
+          "start": 2985.2799999999997
+        },
+        {
+          "title": "Roper - Justice Kavanaugh",
+          "start": 2988.36
+        },
+        {
+          "title": "Roper - Justice Sotomayor",
+          "start": 3029.12
+        },
+        {
+          "title": "Roper - Justice Jackson",
+          "start": 3069.18
+        },
+        {
+          "title": "Lisa S. Blatt (for the Respondents)",
+          "start": 3224.4599999999996
+        },
+        {
+          "title": "Blatt - Justice Thomas",
+          "start": 3342.52
+        },
+        {
+          "title": "Blatt - Justice Gorsuch",
+          "start": 3391.04
+        },
+        {
+          "title": "Blatt - Justice Sotomayor",
+          "start": 3635.68
+        },
+        {
+          "title": "Blatt - Justice Barrett",
+          "start": 3815.06
+        },
+        {
+          "title": "Blatt - Justice Kagan",
+          "start": 4053.2799999999997
+        },
+        {
+          "title": "Blatt - Justice Gorsuch",
+          "start": 4119.9
+        },
+        {
+          "title": "E. Joshua Rosenkranz (for the Petitioner)",
+          "start": 4241.6
+        }
+      ],
+      "mp3_length": 4379,
+      "mp3_size": 35041670,
+      "source": "scotus",
+      "audio_source": "scotus",
+      "audio_sha256": "8d87915ada0ae75284b9adf42bf53271a34e54cbd61577de90d87440a7f676ef",
+      "alignment_source": "scotus_ctc",
+      "alignment_revision": "129a3ca41ba75cd46e212f78dc0ec1a3c569a524f611377b7cb9ef3b73d1019b",
+      "media_revision": "129a3ca41ba75cd46e212f78dc0ec1a3c569a524f611377b7cb9ef3b73d1019b",
+      "podcast_export_revision": "bd29fc9606b9c621e127abb97d7e1ab1b0fd8932c49ed2abf82013b45dfbe8fb",
+      "description": "<p>Grand v. City of University Heights, Ohio</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/25-965.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/25-965\">oyez.org</a></p>\n    <p>Argued on Dec 9, 2026.</p>\n    <p>Petitioner: Daniel Grand.<br>Respondent: City of University Heights, Ohio.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>Daniel Grand, an observant Orthodox Jew, purchased a home in University Heights, Ohio in 2019. Because Orthodox Jewish practice prohibits driving on the Sabbath and High Holidays, Grand could not easily travel to nearby synagogues. His faith also requires adult males to pray in a minyan, a quorum of at least ten adult males. In January 2021, Grand emailed roughly a dozen community members proposing to host a minyan in a single room of his home on the Sabbath and High Holidays. The gatherings would involve no structural changes, no signage, no amplification, and no traffic, since participants would walk. A neighbor complained to Mayor Michael Dylan Brennan, who immediately contacted City Law Director Luke McConville. Within hours, McConville issued a cease-and-desist order (CADO) directing Grand to stop using his home as a place of religious assembly or as a synagogue without first obtaining a special use permit (SUP). The CADO threatened building code citations and additional legal remedies for non-compliance, defined neither \u201cshul\u201d nor \u201cplace of religious assembly,\u201d set no maximum number of permissible attendees, and provided no procedure to stay its effect pending review.</p>\n<p>Grand applied for an SUP, but the City unexpectedly converted the hearing to a \u201cquasi-judicial\u201d format\u2014apparently for the first time in city history\u2014which locked the evidentiary record at the outset and blocked Grand from submitting additional materials. Facing this hostile process and unable to supplement his application, Grand withdrew it. Mayor Brennan then issued a public pronouncement warning that any activities \u201cconsistent with\u201d those of a house of worship still required an SUP, that the City had previously sued and obtained a permanent injunction against another home-based Jewish prayer group, and that neighbors should report any suspicious activity at Grand's address for enforcement. Grand sued the City of University Heights and several officials in the district court, asserting First Amendment free exercise, free speech, and assembly violations, along with RLUIPA and due process claims.</p>\n<p>The district court granted summary judgment to the defendants and dismissed the core constitutional and RLUIPA claims without prejudice for lack of ripeness, concluding that no final land-use decision existed. The U.S. Court of Appeals for the Sixth Circuit affirmed, holding that Grand had \u201cmisapprehended\u201d the nature of the CADO and that his claims remained unripe absent a final determination from the planning commission, without separately analyzing whether the CADO and Mayor Brennan\u2019s post-withdrawal pronouncement independently chilled Grand\u2019s First Amendment rights.</p>\n\n    <p><b>Question</b></p>\n    <p>Does the First Amendment\u2019s chilling-effect doctrine allow a plaintiff to bring a lawsuit based on government threats that deterred religious exercise and assembly, even without a final land-use decision from the government?</p>\n\n    ",
+      "description_source": "oyez",
+      "description_version": "v1",
+      "oyez_metadata_sha256": "8e21f4b3d91429a61763f96b1b2ebbd8b5cddb6823866b30a387d9d1fec1e721",
+      "b2_url": "https://podcast.scotusstats.com/2026/25-965.mp3",
+      "media_uploaded_revision": "129a3ca41ba75cd46e212f78dc0ec1a3c569a524f611377b7cb9ef3b73d1019b",
+      "vtt_url": "https://podcast.scotusstats.com/2026/25-965.vtt"
+    },
+    "26-426": {
+      "docket_number": "26-426",
+      "name": "Dept. of Homeland Security v. D. V. D.",
+      "date_argued_timestamp": 1796774400,
+      "audio_page_url": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-426",
+      "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/26-426.mp3",
+      "mp3_length": 5948,
+      "mp3_size": 47597587,
+      "source": "scotus",
+      "audio_source": "scotus",
+      "description_source": "oyez",
+      "audio_sha256": "c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f",
+      "media_revision": "scotus-c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f",
+      "description": "<p>Department of Homeland Security v. D. V. D.</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/26-426\">oyez.org</a></p>\n    <p>Argued on Dec 9, 2026.</p>\n    <p>Petitioner: Department of Homeland Security.<br>Respondent: D. V. D.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders \u2014 what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>\n<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 \u2014 together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal \u2014 generally within 24 hours or less \u2014 but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>\n<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>\n\n    <p><b>Question</b></p>\n    <p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>\n\n    ",
+      "description_version": "v1",
+      "oyez_metadata_sha256": "f7454890622f4c3940519c3cebccd345d6241665d658c043ff6436ec63a959a5",
+      "b2_url": "https://podcast.scotusstats.com/2026/26-426.mp3",
+      "media_uploaded_revision": "scotus-c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f"
     }
   }
 }
