@@ -29904,7 +29904,8 @@
       "vtt_url": "https://podcast.scotusstats.com/2026/25-246.vtt",
       "artwork_url": "https://scotusstats.com/podcast/alignment/2026-12-01-25-246-argument-1-67442c111abdd32f3915165df615134f5b434ee0bc9c379001e8039143ee13a5.jpg",
       "description_version": "v1",
-      "oyez_metadata_sha256": "3d8bc4b2cc03226707bc551eb1bbe47933e142188f28d2d550a317bb9913269c"
+      "oyez_metadata_sha256": "3d8bc4b2cc03226707bc551eb1bbe47933e142188f28d2d550a317bb9913269c",
+      "youtube_url": "https://www.youtube.com/watch?v=A5mL8G-tP_E"
     },
     "25-238": {
       "docket_number": "25-238",
