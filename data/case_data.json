@@ -30698,17 +30698,169 @@
       "audio_page_url": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-426",
       "mp3_url": "https://www.supremecourt.gov/media/audio/mp3files/26-426.mp3",
       "mp3_length": 5948,
-      "mp3_size": 47597587,
+      "mp3_size": 47594273,
       "source": "scotus",
       "audio_source": "scotus",
       "description_source": "oyez",
       "audio_sha256": "c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f",
-      "media_revision": "scotus-c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f",
-      "description": "<p>Department of Homeland Security v. D. V. D.</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/26-426\">oyez.org</a></p>\n    <p>Argued on Dec 9, 2026.</p>\n    <p>Petitioner: Department of Homeland Security.<br>Respondent: D. V. D.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders \u2014 what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>\n<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 \u2014 together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal \u2014 generally within 24 hours or less \u2014 but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>\n<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>\n\n    <p><b>Question</b></p>\n    <p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>\n\n    ",
+      "media_revision": "b4526e76b71997f7ae4af1fd0164ec357ab966f396fbba23a3a7b8a567787cc5",
+      "description": "<p>Department of Homeland Security v. D. V. D.</p>\n    <p><a href=\"None\">Justia</a> &middot; <a href=\"https://www.supremecourt.gov/docket/docketfiles/html/public/26-426 .html\">Docket</a> &middot; <a href=\"https://www.oyez.org/cases/2026/26-426\">oyez.org</a></p>\n    <p>Argued on Dec 9, 2026.</p>\n    <p>Petitioner: Department of Homeland Security.<br>Respondent: D. V. D.</p>\n    \n    <p><b>Facts of the case (from oyez.org)</b></p>\n    <p>When the government issues a final removal order against a noncitizen, that order designates a specific country to which the person will be removed. Beginning in early 2025, the Department of Homeland Security began sending noncitizens with final removal orders to countries never mentioned in those orders \u2014 what the parties call third-country removals. In February 2025, U.S. Immigration and Customs Enforcement issued an internal directive instructing officers to identify noncitizens who had received protection from removal to a specific country and to assess whether those individuals could instead be sent elsewhere. One named plaintiff, O.C.G., had been granted protection from removal to Guatemala, his country of citizenship; under the new policy, DHS removed him to Mexico, from which Mexico then deported him back to Guatemala.</p>\n<p>In March 2025, four noncitizens with final removal orders filed a class action alleging that DHS was conducting third-country removals without providing effective notice of the intended destination or a meaningful chance to argue that they faced a risk of persecution or torture there. DHS responded by issuing a written policy document in March 2025, later supplemented by a memorandum in July 2025 \u2014 together called the Guidance. Under the Guidance, when a receiving country has given diplomatic assurances that removed noncitizens will not be persecuted or tortured, DHS may proceed with a third-country removal without providing any notice. When no such assurances exist, the Guidance calls for notifying the noncitizen of the intended destination and allows them to affirmatively state a fear before removal \u2014 generally within 24 hours or less \u2014 but does not require officers to ask whether the person has any such fear. The district court certified a class of all noncitizens with final removal orders who were removed or would be removed on or after February 18, 2025, to a country not previously identified in their removal proceedings.</p>\n<p>The U.S. District Court for the District of Massachusetts entered final judgment for the class and set aside the Guidance. The U.S. Court of Appeals for the First Circuit affirmed in part and vacated in part.</p>\n\n    <p><b>Question</b></p>\n    <p>Does federal immigration law require the government to notify noncitizens and give them an opportunity to assert fear of persecution or torture before removing them to a country not named in their removal orders?</p>\n\n    ",
       "description_version": "v1",
-      "oyez_metadata_sha256": "f7454890622f4c3940519c3cebccd345d6241665d658c043ff6436ec63a959a5",
+      "oyez_metadata_sha256": "e71acdfc9f61a70e4bcc2afb2162416c822996b8ed553c5ea2248b2b57043d85",
       "b2_url": "https://podcast.scotusstats.com/2026/26-426.mp3",
-      "media_uploaded_revision": "scotus-c5f0f91ae584441ba8bb788eba784975c5e825f400fd428712b6585d47319f5f"
+      "media_uploaded_revision": "b4526e76b71997f7ae4af1fd0164ec357ab966f396fbba23a3a7b8a567787cc5",
+      "argument_date": "2026-12-09",
+      "chapters": [
+        {
+          "title": "D. John Sauer (for the United States)",
+          "start": 0.32
+        },
+        {
+          "title": "Sauer - Justice Thomas",
+          "start": 146.82
+        },
+        {
+          "title": "Sauer - Justice Sotomayor",
+          "start": 180.3
+        },
+        {
+          "title": "Sauer - Justice Kagan",
+          "start": 391.76
+        },
+        {
+          "title": "Sauer - Justice Jackson",
+          "start": 480.82
+        },
+        {
+          "title": "Sauer - Justice Roberts",
+          "start": 586.76
+        },
+        {
+          "title": "Sauer - Justice Kagan",
+          "start": 674.78
+        },
+        {
+          "title": "Sauer - Justice Sotomayor",
+          "start": 888.62
+        },
+        {
+          "title": "Sauer - Justice Barrett",
+          "start": 1083.78
+        },
+        {
+          "title": "Sauer - Justice Kavanaugh",
+          "start": 1170.46
+        },
+        {
+          "title": "Sauer - Justice Gorsuch",
+          "start": 1301.6
+        },
+        {
+          "title": "Sauer - Justice Alito",
+          "start": 1535.2600000000002
+        },
+        {
+          "title": "Sauer - Justice Sotomayor",
+          "start": 1805.08
+        },
+        {
+          "title": "Sauer - Justice Kagan",
+          "start": 2069.44
+        },
+        {
+          "title": "Sauer - Justice Gorsuch",
+          "start": 2276.2200000000003
+        },
+        {
+          "title": "Sauer - Justice Kavanaugh",
+          "start": 2404.2000000000003
+        },
+        {
+          "title": "Sauer - Justice Barrett",
+          "start": 2807.64
+        },
+        {
+          "title": "Sauer - Justice Jackson",
+          "start": 2985.52
+        },
+        {
+          "title": "Matthew H. Adams (for the Respondents)",
+          "start": 3445.1400000000003
+        },
+        {
+          "title": "Adams - Justice Thomas",
+          "start": 3574.66
+        },
+        {
+          "title": "Adams - Justice Jackson",
+          "start": 3702.64
+        },
+        {
+          "title": "Adams - Justice Alito",
+          "start": 3739.36
+        },
+        {
+          "title": "Adams - Justice Kagan",
+          "start": 3870.6200000000003
+        },
+        {
+          "title": "Adams - Justice Alito",
+          "start": 3907.76
+        },
+        {
+          "title": "Adams - Justice Kagan",
+          "start": 3946.6400000000003
+        },
+        {
+          "title": "Adams - Justice Gorsuch",
+          "start": 3997.7200000000003
+        },
+        {
+          "title": "Adams - Justice Roberts",
+          "start": 4265.4
+        },
+        {
+          "title": "Adams - Justice Kavanaugh",
+          "start": 4428.96
+        },
+        {
+          "title": "Adams - Justice Alito",
+          "start": 4687.76
+        },
+        {
+          "title": "Adams - Justice Sotomayor",
+          "start": 4900.9400000000005
+        },
+        {
+          "title": "Adams - Justice Kagan",
+          "start": 5104.24
+        },
+        {
+          "title": "Adams - Justice Alito",
+          "start": 5267.14
+        },
+        {
+          "title": "Adams - Justice Sotomayor",
+          "start": 5351.72
+        },
+        {
+          "title": "Adams - Justice Kavanaugh",
+          "start": 5463.62
+        },
+        {
+          "title": "Adams - Justice Jackson",
+          "start": 5522.74
+        },
+        {
+          "title": "D. John Sauer (for the United States)",
+          "start": 5785.099999999999
+        }
+      ],
+      "alignment_source": "scotus_ctc",
+      "alignment_revision": "b4526e76b71997f7ae4af1fd0164ec357ab966f396fbba23a3a7b8a567787cc5",
+      "podcast_export_revision": "f46a87f58210eb881d80cb25b7b0774c89834dc524e07d8695ac3b654ef10068",
+      "youtube_url": "https://www.youtube.com/watch?v=9d6HJ0yLf10",
+      "vtt_url": "https://podcast.scotusstats.com/2026/26-426.vtt"
     }
   }
 }
